@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "gstat"
+name = "ghstat"
 version = "1.0.0"

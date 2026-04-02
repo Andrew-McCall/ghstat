@@ -1,4 +1,4 @@
-# gstat
+# ghstat
 
 A terminal CLI that displays today's git commit statistics in a formatted table.
 
@@ -22,38 +22,22 @@ A terminal CLI that displays today's git commit statistics in a formatted table.
 Show stats since midnight:
 
 ```sh
-gstat
+ghstat
 ```
 
 Show stats for a custom time period:
 
 ```sh
-gstat "1 week ago"
-gstat "yesterday"
-gstat "2025-01-01"
+ghstat "1 week ago"
+ghstat "yesterday"
+ghstat "2025-01-01"
 ```
 
 Any date string accepted by `git log --since` works.
 
-## Building
-
-Requires Rust (edition 2024).
-
-```sh
-cargo build --release
-```
-
-The compiled binary is at `target/release/gstat`.
-
-## Install
-
-```sh
-cargo install --path .
-```
-
 ## History
 
-This CLI replaces the following bash alias:
+This tool replaces the my old bash alias:
 
 ```bash
 alias gstat='git log --since="midnight" --pretty=tformat:"%H" --numstat | awk '\''{
