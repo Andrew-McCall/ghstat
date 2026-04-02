@@ -1,0 +1,17 @@
+[package]
+name = "gstat"
+version = "0.1.0"
+edition = "2024"
+description = "A terminal CLI that displays today's git commit statistics."
+license = "MIT"
+repository = "https://github.com/Andrew-McCall/gstat"
+homepage = "https://github.com/Andrew-McCall/gstat"
+categories = ["command-line-utilities"]
+keywords = ["cli", "git", "terminal", "statistics", "stats"]
+readme = "README.md"
+
+[[bin]]
+name = "gstat"
+path = "src/main.rs"
+
+[dependencies]
